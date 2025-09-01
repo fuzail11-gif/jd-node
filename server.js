@@ -16,7 +16,7 @@ server.listen(process.env.PORT, () => {
 });
 app.use(
   cors({
-    origin: "http://localhost:5173", // your React frontend
+    origin: "https://jdaxe.netlify.app/", // your React frontend
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true,
